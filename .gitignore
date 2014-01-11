@@ -1,2 +1,4 @@
 build
 composer.lock
+config.bat
+node_modules
